@@ -1,0 +1,11 @@
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+
+data/
+models/
+preprocessed_data/
+optuna_studies.db*
+submission.csv
